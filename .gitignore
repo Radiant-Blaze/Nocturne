@@ -1,0 +1,12 @@
+# Local Rainmeter backups and development scratch files.
+@Vault/Backup_*/
+@Vault/Plugins/
+_DevTest/
+Rainmeter.data
+Rainmeter.ini
+*.bak
+*.bak[0-9]*
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
